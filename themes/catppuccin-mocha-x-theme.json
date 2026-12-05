@@ -3,6 +3,7 @@
     "type": "dark",
     "semanticHighlighting": true,
     "semanticTokenColors": {
+        "dv2DeltaxmlElement": "#94e2d5",
         "attributeValue": {
             "foreground": "#a6e3a1"
         },
