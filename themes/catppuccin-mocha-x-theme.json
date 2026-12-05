@@ -4,7 +4,7 @@
     "semanticHighlighting": true,
     "semanticTokenColors": {
         "dv2DeltaxmlElement": "#94e2d5",
-        "dv2DeltaxmlAttribute": "#F38BA8",
+        "dv2DeltaxmlAttribute": "#f38ba8",
         "attributeValue": {
             "foreground": "#a6e3a1"
         },
@@ -27,8 +27,8 @@
             "foreground": "#74c7ec"
         },
         "xdocTag": {
-            "foreground": "#F2CDCD",
-             "fontStyle": "italic"
+            "foreground": "#f2cdcd",
+            "fontStyle": "italic"
         },
         "attributeEquals": {
             "foreground": "#7f849c"
@@ -781,10 +781,7 @@
         "editorBracketHighlight.foreground5": "#74c7ec",
         "editorBracketHighlight.foreground6": "#cba6f7",
         "editorBracketHighlight.unexpectedBracket.foreground": "#eba0ac",
-        "button.secondaryBorder": "#cba6f7",
-        "table.headerBackground": "#313244",
-        "table.headerForeground": "#cdd6f4",
-        "list.focusAndSelectionBackground": "#45475a"
+        "button.secondaryBorder": "#cba6f7"
     },
     "tokenColors": [
         {
@@ -1246,7 +1243,7 @@
             }
         },
         {
-            "name": "YAML anchor puctuation",
+            "name": "YAML anchor punctuation",
             "scope": [
                 "punctuation.definition.anchor.yaml",
                 "punctuation.definition.alias.yaml"
@@ -1607,7 +1604,7 @@
                 "constant.character.entity.xml",
                 "constant.character.entity.xml punctuation",
                 "constant.character.entity.js.jsx",
-                "constant.charactger.entity.js.jsx punctuation",
+                "constant.character.entity.js.jsx punctuation",
                 "constant.character.entity.tsx",
                 "constant.character.entity.tsx punctuation"
             ],
@@ -2553,7 +2550,6 @@
             "scope": [
                 "comment.line.shebang",
                 "comment.line.shebang punctuation.definition.comment",
-                "comment.line.shebang",
                 "punctuation.definition.comment.shebang.shell",
                 "meta.shebang.shell"
             ],
@@ -2573,8 +2569,6 @@
         {
             "name": "Shell interpolated command",
             "scope": [
-                "meta.function-call.arguments.shell punctuation.definition.variable.shell",
-                "meta.function-call.arguments.shell punctuation.section.interpolation",
                 "meta.function-call.arguments.shell punctuation.definition.variable.shell",
                 "meta.function-call.arguments.shell punctuation.section.interpolation"
             ],
