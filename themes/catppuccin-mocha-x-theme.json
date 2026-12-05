@@ -4,6 +4,7 @@
     "semanticHighlighting": true,
     "semanticTokenColors": {
         "dv2DeltaxmlElement": "#94e2d5",
+        "dv2DeltaxmlAttribute": "#F38BA8",
         "attributeValue": {
             "foreground": "#a6e3a1"
         },

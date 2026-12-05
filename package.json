@@ -80,6 +80,11 @@
                 "label": "X Catppuccin Mocha",
                 "uiTheme": "vs-dark",
                 "path": "./themes/catppuccin-mocha-x-theme.json"
+            },
+            {
+                "label": "X Catppuccin Latte",
+                "uiTheme": "vs",
+                "path": "./themes/catppuccin-latte-x-theme.json"
             }
         ]
     }
